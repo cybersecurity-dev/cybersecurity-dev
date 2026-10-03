@@ -44,22 +44,23 @@
 *   Malware Analysis
 *   Vulnerability Research
 *   Exploit Development
-*   Network Behavior Anomaly Detection
+*   Network Behavior/Anomaly Detection
 *   Windows/Linux Internals
 *   Driver Development
 *   Compiler Development
-*   Capture the Flag (CTF) 
+*   Capture the Flag (`CTF`) 
 *   Artificial Intelligence and Cybersecurity Research
 *   Smart Contracts
 
 ## 💻 Tech Stack:
+
 ---
 
 ### Programming Languages
 
 * [![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=cprogramming&type=&language=&sort=name) [![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=cpp&type=public&language=&sort=name) [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://github.com/cybersecurity-dev?tab=repositories&q=&type=&language=python&sort=name)
-* [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=golang&type=&language=&sort=name) [![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=rust&type=&language=&sort=name) [![F#](https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=fff)](https://github.com/cybersecurity-dev?tab=repositories&q=fsharp&type=&language=&sort=name)
 * [![Assembly](https://img.shields.io/badge/assembly-%2300599C.svg?style=for-the-badge&logo=assembly&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=assembly&type=&language=&sort=name) [![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=shell-script&type=&language=&sort=name) [![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=csharp&type=&language=&sort=name)
+* [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=golang&type=&language=&sort=name) [![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=rust&type=&language=&sort=name) [![F#](https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=fff)](https://github.com/cybersecurity-dev?tab=repositories&q=fsharp&type=&language=&sort=name)
 
 ### AI Framework
 * [![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=scikit-learn&type=public&language=&sort=name) [![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)](https://github.com/cybersecurity-dev?tab=repositories&q=tensorflow&type=public&language=&sort=name)
@@ -76,7 +77,7 @@
 [![daily.dev](https://img.shields.io/badge/daily.dev-CE3DF3?style=for-the-badge&logo=daily.dev&logoColor=white)](https://app.daily.dev/cyberdefense)
 
 ## Social Network
-[![Linktree](https://img.shields.io/badge/LinkTree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/CyberDefence)
+[![Linktree](https://img.shields.io/badge/LinkTree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/CyberThreatDefense)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=fff)](https://bsky.app/profile/cyberthreatdefence.bsky.social)
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/CTDefence)
 [![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=fff)](https://mastodon.social/@cyberthreatdefence)
@@ -85,8 +86,8 @@
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=fff)](https://gitlab.com/cyberthreatdefense)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/CyberDefenseCenter)
 
-
 ---
+
 ## 📫 How to reach me
 <p align="left">
   <!-- Keybase -->
@@ -102,14 +103,3 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Zoom_logo.svg" alt="Zoom" height="25"/>
   </a>
 </p>
-
-
-<!---
-cybersecurity-dev/cybersecurity-dev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-
-- 💞️ I’m looking to collaborate on ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
---->
