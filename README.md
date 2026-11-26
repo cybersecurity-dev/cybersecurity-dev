@@ -9,21 +9,21 @@
 </div>
 <br />
 
-<div class="text-center">
+<div class="text-center" align="center" >
   <a href="https://cyberthreatdefence.com">    
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=cybersecurity-dev&theme=xcode&hide_border=true" alt="Activity graph" />
+      <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cybersecurity-dev&layout=compact&langs_count=7&bg_color=30,e96443,904e95&title_color=fff&text_color=fff" />      
+      <img height="200em" src="https://github-readme-streak-stats.herokuapp.com/?user=cybersecurity-dev&theme=discord_old_blurple&hide_border=true&fire=DD2727" />
    </a>
 </div>
 <div class="text-center">
+  <a href="https://cyberthreatdefence.com">    
+      <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=cybersecurity-dev&theme=xcode&hide_border=true" alt="Activity graph" />
+   </a>
+</div>
+<div class="text-center" align="center" >
     <a href="https://cyberthreatdefence.com">
-        <img src="https://github-readme-stats.vercel.app/api?username=cybersecurity-dev&show_icons=true&line_height=33&count_private=true&theme=dark" alt="cybersecurity-dev's GitHub Stats" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cybersecurity-dev&&hide=cmake&langs_count=4&line_height=45&theme=dark" />
+        <img align="center" src="https://github-readme-stats.vercel.app/api?username=cybersecurity-dev&show_icons=true&line_height=33&count_private=true&theme=dark" alt="cybersecurity-dev's GitHub Stats" />
     </a>
-</div>
-<div class="text-center">
-  <a href="https://cyberthreatdefence.com">    
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=cybersecurity-dev&line_height=45&theme=dark" />
-   </a>
 </div>
 <div class="text-center">
     <a href="https://cyberthreatdefence.com">
