@@ -89,6 +89,10 @@
 ---
 
 ## 📫 How to reach me
+
+💬 **`Message me on Matrix:`**
+> [![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@cyberthreatdefense:matrix.org)
+
 <p align="left">
   <!-- Keybase -->
   <a href="https://keybase.io/cyberdefence" target="_blank">
