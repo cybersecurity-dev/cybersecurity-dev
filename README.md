@@ -99,7 +99,7 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/keybase.svg" alt="Keybase" width="40" height="40"/>
   </a>
   <!-- Discord -->
-  <a href="https://discord.com/users/1398329285160341554" target="_blank">
+  <a href="https://discord.gg/aWgfbMgRW" target="_blank">
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Discord.svg" alt="Discord" height="30"/>
   </a>
   <!-- Zoom -->
