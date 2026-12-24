@@ -239,4 +239,4 @@ Open cybersecurity resources for researchers, analysts and students: curated rea
 
 ---
 
-<sub>Material published here is intended for education, defensive security and authorised research only.</sub>
+<sub>...</sub>
